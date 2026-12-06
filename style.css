@@ -1,0 +1,132 @@
+/* Task 5: Body typography & colour name background */
+body {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  background-color: beige;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+}
+
+/* Task 4 & Task 5: Header styled with ID selector and rgb() background */
+#site-header {
+  background-color: rgb(44, 62, 80);
+  color: white;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+#site-header h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin: 0 0 8px 0;
+}
+
+#site-header .tagline {
+  margin: 0;
+  font-size: 1.1rem;
+  color: rgb(225, 232, 238);
+}
+
+/* Main layout container */
+main {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+/* Task 5: h2 right-aligned with dotted underline */
+h2 {
+  text-align: right;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 6px;
+  color: rgb(44, 62, 80);
+  margin-bottom: 16px;
+}
+
+/* Task 4, Task 5 & Task 6: Book cards with class selector, %, box model, inline-block */
+.cards-container {
+  text-align: center;
+}
+
+.book-card {
+  display: inline-block;
+  width: 30%;
+  box-sizing: border-box;
+  vertical-align: top;
+  text-align: left;
+  background-color: #fffdf7;
+  border: 3px dashed #8b6f47;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px;
+}
+
+/* External color rule on h3 — overridden by inline style on Maths Magic (Task 7) */
+.book-card h3 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.book-card h3 i {
+  margin-right: 6px;
+}
+
+/* Task 5: Book prices styled with hsl() */
+.book-card b {
+  color: hsl(145, 63%, 30%);
+}
+
+/* Task 5 & Task 6: Buttons with em padding, rounded corners, border, and hover */
+.action-buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  padding: 0.65em 1.4em;
+  margin: 0 8px;
+  border-radius: 8px;
+  border: 2px solid rgb(44, 62, 80);
+  background-color: rgb(44, 62, 80);
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #fffdf7;
+  color: rgb(44, 62, 80);
+}
+
+/* Task 6: Contact list with square bullets and 10px spacing */
+.contact-list {
+  list-style-type: square;
+  padding-left: 24px;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+}
+
+.contact-list i {
+  margin-right: 8px;
+  color: rgb(44, 62, 80);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 16px;
+  margin-top: 20px;
+  border-top: 1px solid #cbbca4;
+  color: #555555;
+}
