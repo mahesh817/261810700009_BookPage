@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageNest | Sample Bookstore Page</title>
+
+  <!-- Font Awesome for icons (Task 6) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- External CSS (Task 4) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS for italic footer text (Task 4) -->
+  <style>
+    footer {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header (Task 1) -->
+  <header id="site-header">
+    <h1>PageNest</h1>
+    <p class="tagline">Your imaginary corner for good books.</p>
+  </header>
+
+  <main>
+    <!-- About Section (Task 2) -->
+    <section id="about">
+      <h2>About the Store</h2>
+      <p>
+        Welcome to PageNest! Enjoy <strong>Free delivery on your 1<sup>st</sup> order</strong> when you explore our collection.
+        A good book is <em>always</em> a good friend, and as we say in Hindi,
+        <i>Pustak hi sachcha mitra hai</i>.
+        <em>This is a practice page and <strong>does not sell real books</strong>.</em>
+      </p>
+    </section>
+
+    <!-- Featured Books Section (Task 3) -->
+    <section id="featured-books">
+      <h2>Featured Books</h2>
+
+      <div class="cards-container">
+        <div class="book-card">
+          <h3><i class="fa-solid fa-book"></i> The Little Coder</h3>
+          <p>A fun beginner's guide to logic, loops, and building your first web page — <b>₹ 199</b></p>
+        </div>
+
+        <div class="book-card">
+          <h3><i class="fa-solid fa-book"></i> Chemistry Made Easy</h3>
+          <p>Simple explanations of everyday reactions, from water to H<sub>2</sub>SO<sub>4</sub> — <b>₹ 249</b></p>
+        </div>
+
+        <div class="book-card">
+          <!-- Inline style on Maths Magic h3 (Task 4 & Task 7) -->
+          <h3 style="color: darkred;"><i class="fa-solid fa-book"></i> Maths Magic</h3>
+          <p>Master tricky algebra identities like x<sup>3</sup> + y<sup>3</sup> with ease — <b>₹ 299</b></p>
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <button type="button" class="btn">Browse Books</button>
+        <button type="button" class="btn">View Offers</button>
+      </div>
+    </section>
+
+    <!-- Contact Section (Task 3) -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope"></i> books@example.com</li>
+        <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+        <li><i class="fa-solid fa-shop"></i> Shop No. 0</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer (Task 3) -->
+  <footer>
+    <p>&copy; PageNest &mdash; practice page by Mahesh Koeri.</p>
+  </footer>
+
+  <!--
+    Task 7: The inline style on the Maths Magic <h3> wins over style.css because inline styles have higher CSS specificity than rules in an external stylesheet.
+    Task 8: Live edits in Chrome DevTools only change the temporary in-memory DOM/CSS in the browser and do not modify style.css on disk, so refreshing reloads the original file and resets the change.
+  -->
+</body>
+</html>
